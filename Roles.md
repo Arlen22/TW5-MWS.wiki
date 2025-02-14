@@ -15,7 +15,7 @@ These are thoughts on the subject. This is not implemented yet and it may end up
   - Admins can make anyone the owner of an "extra organization" (they cannot change ownership of a user's primary organization)
 
 
-Even though it sounds like I'm expecting this to be some kind of public document sharing platform, the setup actually has multiple use-cases within a single organization that are just as complicated. For instance, in a company, department heads could be organizations, department managers as managers, and everyone else as users. 
+Even though it sounds like I'm expecting this to be some kind of public document sharing platform or online collaboration, the setup actually has multiple use-cases within a single organization that are just as complicated.
 
 ### To recap the various roles in an organization
 
