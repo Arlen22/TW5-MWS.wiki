@@ -21,6 +21,8 @@ Routing generally works well, but the current routes are all strictly path based
 
 I think it would be a lot more streamlined to separate the concerns into different sections. Each of those would operate as their own submodule. 
 
+Why? Because this is how complicated permissions can get: [Wiki: Roles (not AWS IAM)](https://github.com/Arlen22/TW5-MWS/wiki/Roles-(not-AWS-IAM))
+
 - **Auth** determines who the user is.
   - Auth adapters that connect third-party auth services, with fields like profile pic, display name, email, etc.
   - Auth strategies like session cookies or access tokens.
