@@ -21,7 +21,7 @@ Routing generally works well, but the current routes are all strictly path based
 
 I think it would be a lot more streamlined to separate the concerns into different sections. Each of those would operate as their own submodule. 
 
-Why? Because this is how complicated permissions can get: [Wiki: Roles (not AWS IAM)](https://github.com/Arlen22/TW5-MWS/wiki/Roles-(not-AWS-IAM))
+Why? Because this is how complicated permissions can get:
 
 - **Auth** determines who the user is.
   - Auth adapters that connect third-party auth services, with fields like profile pic, display name, email, etc.
@@ -29,8 +29,8 @@ Why? Because this is how complicated permissions can get: [Wiki: Roles (not AWS 
   - Login and registration forms, email and phone interactions, etc.
 - **Users** contains all the code for changing what the user is allowed to do.
   - List of users, with tabs for pending, roles, etc.
-  - Handle user registrations and give starting permissions.
-  - Manage sharing and collaboration permissions (owners, editors, viewers, etc).
+  - Handle user registrations and initial setup.
+  - Manage sharing and collaboration permissions: [Wiki: Roles (not AWS IAM)](https://github.com/Arlen22/TW5-MWS/wiki/Roles-(not-AWS-IAM))
 - **Recipes** shows the user their available recipes and lets them create or modify.
   - Allow the user to manage their own recipes and bags.
   - Admins can define scoped bags which are added to recipes based on the user's role.
