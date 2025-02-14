@@ -5,17 +5,27 @@ These are thoughts on the subject. This is not implemented yet and it may end up
 A short list of options in a JSON file alongside the database (or with the database settings) which determines some permanent settings. 
   - Whether admins can change user email address or oauth identity and set user passwords (account takeover).
   - Whether admins can view site content unrestricted (account privacy).
-  - The max visibility that admins can set.
-  - Enable manager role (some people don't need this much complication).
+  - Sets the max visibility owners and admins can set (since that shouldn't need to change).
+  - Whether users or admins can create extra orgs. (every user has their own primary org)
   - Whether user role can be given permission to edit recipe (it can be abused).
   - The default default visibility (before orgs change it).
-  - Decide whether users can create extra orgs or only admins.
+
+
+Logical groupings and definitions
+
+- A user is a logical grouping of logins.
+- Admins are users with site-wide privileges. 
+- An organization is a logical grouping of users and content they interact with.
+- The organization owner is a user who sets the privileges other users have in the organization.
+- Every user is the owner of their own personal organization. Depending on site settings they may "own" additional organizations. 
+- The owner may delegate some power to managers. 
 
 ### There are multiple roles
 
-- **admin** - Can handle user problems, change site-wide settings, etc.
-  - Despite being able to set the max visibility, they cannot force a change in visibility. 
-- **organization** - A user account which wants to delegate access. Can set manager permissions, and do manager stuff.
+- **admin** - Granted site-wide permissions.
+  - Can handle user problems, change site-wide settings, etc.
+  - Able to set max visibility 
+- **owner** - Granted organization level permissions. 
   - This could be an IT administrator, a game streamer with an org, or just a normal user. 
 - **manager** - Can create recipes, assign users, etc. Can set user permissions.
   - Department managers, stream moderators, org officers, or anyone else who is helping to manage.
