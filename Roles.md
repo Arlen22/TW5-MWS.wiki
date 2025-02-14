@@ -4,16 +4,19 @@ These are thoughts on the subject. This is not implemented yet and it may end up
 ## Logical groupings and definitions
 
 - A user is a logical grouping of logins.
-- An organization ("content space") is a logical grouping of users and content they interact with.
-  - If enabled, every user is the owner of their own personal organization. 
-  - If enabled, they may own additional organizations. 
+- An organization ("content space") is a logical grouping of users and the content they interact with.
 - The organization owner is a user who sets the privileges other users have in the organization.
+  - If enabled, every user is the owner of their own personal organization. 
+  - If enabled, they may own extra organizations. 
   - The organization owner has all privileges in the organization except those they explicitly deny themself. 
   - They cannot deny themself the ability to change privileges in the organization. 
   - They may delegate to managers. 
 - Admins are users with site-wide privileges. 
-  - Admins can make anyone the owner of an "extra organization" (they cannot change ownership of a user's primary organization)
-
+  - The admin role is separate from the owner role. They are not site-wide owners.
+  - Admins can take various actions on extra orginizations, depending on site settings.
+  - Admins can manage users access to the site and take related actions.
+  - Depending on settings, admins cannot view content that does not belong to them, unless shared (the exact privacy details here aren't important, it's the technical features that I'm including this for).
+- Site admins can define a public content space which everyone can view, and an additional content space which authenticated users can view. These act as implicit organizations with admins given permissions as managers.
 
 Even though it sounds like I'm expecting this to be some kind of public document sharing platform or online collaboration, the setup actually has multiple use-cases within a single organization that are just as complicated.
 
@@ -52,3 +55,5 @@ A short list of options in a JSON file alongside the database (or with the datab
 - Whether non-admin users can be given additional content spaces (extra organizations).
 - Whether non-admin users can create their own additional content spaces (extra organizations).
 - Whether additional content spaces created by non-admin users can be removed from them by admins (this will depend on the use case).
+
+
