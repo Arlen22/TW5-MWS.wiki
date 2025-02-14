@@ -47,5 +47,7 @@ Even though it sounds like I'm expecting this to be some kind of public document
 - **writer** - can edit tiddlers, optionally filtered
 - **reader** - can view tiddlers, optionally filtered
 
+Notes: 
+
 - The owner can set groups with specific reader and writer permission filters and assign users to those groups. 
 - Owners and site admins cannot have reader filters.
