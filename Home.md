@@ -30,7 +30,7 @@ Why? Because this is how complicated permissions can get:
 - **Users** contains all the code for changing what the user is allowed to do.
   - List of users, with tabs for pending, roles, etc.
   - Handle user registrations and initial setup.
-  - Manage sharing and collaboration permissions: [Wiki: Roles (not AWS IAM)](https://github.com/Arlen22/TW5-MWS/wiki/Roles-(not-AWS-IAM))
+  - Manage sharing and collaboration permissions: [Roles](https://github.com/Arlen22/TW5-MWS/wiki/Roles)
 - **Recipes** shows the user their available recipes and lets them create or modify.
   - Allow the user to manage their own recipes and bags.
   - Admins can define scoped bags which are added to recipes based on the user's role.
