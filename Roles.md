@@ -1,22 +1,6 @@
 These are thoughts on the subject. This is not implemented yet and it may end up looking a bit different. 
 
 
-## JSON settings file
-
-A short list of options in a JSON file alongside the database (or with the database settings) which determines some permanent settings that depend on the use case.
-
-- Whether admins can change user email address or oauth identity and set user passwords (account takeover).
-- Whether admins can view site content unrestricted (account privacy).
-- Sets the max visibility owners and admins can set (since that shouldn't need to change).
-- The default default visibility (before orgs change it).
-
-### settings for content spaces (organizations)
-
-- Whether new users get their own personal content space (personal organization).
-- Whether non-admin users can be given additional content spaces (extra organizations).
-- Whether non-admin users can create their own additional content spaces (extra organizations).
-- Whether additional content spaces created by non-admin users can be removed from them by admins (this will depend on the use case).
-
 ## Logical groupings and definitions
 
 - A user is a logical grouping of logins.
@@ -51,3 +35,20 @@ Notes:
 
 - The owner can set groups with specific reader and writer permission filters and assign users to those groups. 
 - Owners and site admins cannot have reader filters.
+
+
+## JSON settings file
+
+A short list of options in a JSON file alongside the database (or with the database settings) which determines some permanent settings that depend on the use case.
+
+- Whether admins can change user email address or oauth identity and set user passwords (account takeover).
+- Whether admins can view site content unrestricted (account privacy).
+- Sets the max visibility owners and admins can set (since that shouldn't need to change).
+- The default default visibility (before orgs change it).
+
+### settings for content spaces (organizations)
+
+- Whether new users get their own personal content space (personal organization).
+- Whether non-admin users can be given additional content spaces (extra organizations).
+- Whether non-admin users can create their own additional content spaces (extra organizations).
+- Whether additional content spaces created by non-admin users can be removed from them by admins (this will depend on the use case).
