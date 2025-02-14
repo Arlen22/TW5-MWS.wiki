@@ -49,3 +49,6 @@ At first the temptation is always to try to make Typescript allow all of Javascr
 
 But while it may be less flexible, it is a lot more readable and reliable. When you look at a function, you don't have to guess what is supposed to be going in there, or depend on Javascript coercing values around. 
 
+## Users
+
+see AWS Cognito (aka auth) and AWS IAM (aka roles).
