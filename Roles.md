@@ -1,6 +1,6 @@
 These are thoughts on the subject. This is not implemented yet and it may end up looking a bit different. Even though it sounds like I'm expecting this to be some kind of public document sharing platform, the setup actually has multiple use-cases within a single organization that are just as complicated. For instance, in a company, department heads could be organizations, department managers as managers, and everyone else as users. Every user also has their own implicit "organization" profile.
 
-### Groups
+### site-wide settings
 
 A short list of options in a JSON file alongside the database (or with the database settings) which determines some permanent settings. 
   - Whether admins can change user email address or oauth identity and set user passwords (account takeover).
