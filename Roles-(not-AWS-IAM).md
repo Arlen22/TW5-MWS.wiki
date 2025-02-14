@@ -33,6 +33,8 @@ Even though it sounds like I'm expecting this to be some kind of public document
 - **writer** - can edit tiddlers, optionally filtered
 - **reader** - can view tiddlers, optionally filtered
 
+Owners can create permission profiles which define reader and writer filters, then assign them to users or groups (or to their access to a specific wiki), and when they update the permission profile the changes apply everywhere. 
+
 I mean look, at some point I'm just implementing an entire Identity Access Management service. 
 
 ## JSON settings file
