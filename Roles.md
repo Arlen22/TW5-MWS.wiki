@@ -1,6 +1,5 @@
 These are thoughts on the subject. This is not implemented yet and it may end up looking a bit different. 
 
-
 ## Logical groupings and definitions
 
 - A user is a logical grouping of logins.
@@ -34,11 +33,7 @@ Even though it sounds like I'm expecting this to be some kind of public document
 - **writer** - can edit tiddlers, optionally filtered
 - **reader** - can view tiddlers, optionally filtered
 
-Notes: 
-
-- The owner can set groups with specific reader and writer permission filters and assign users to those groups. 
-- Owners and site admins cannot have reader filters.
-
+I mean look, at some point I'm just implementing an entire Identity Access Management service. 
 
 ## JSON settings file
 
