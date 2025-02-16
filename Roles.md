@@ -1,6 +1,6 @@
 These are thoughts on the subject. This is not implemented yet and it may end up looking a bit different. 
 
-This is a full blown role-based identity & access management system. There will also be a simpler version of this.
+This is a full blown role-based identity & access management system. However we are unlikely to need this level of sophistication immediately. 
 
 ## Logical groupings and definitions
 
